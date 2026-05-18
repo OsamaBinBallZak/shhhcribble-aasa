@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9W82X49JZS.com.hendrivanniekerk.shhhcribble"],
+        "components": [
+          { "/": "/keyboard/*" }
+        ]
+      }
+    ]
+  }
+}
